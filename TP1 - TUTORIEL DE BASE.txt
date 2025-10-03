@@ -1,0 +1,8 @@
+Quels sont les éléments de la fenêtre ci-dessus caractéristiques d'un environnement RAD ?
+
+
+L'identifiant du TextView dans le code xml apparait comme suit : android:id="@+id/monTexte"
+
+Refactor pour valider les changements
+
+Hardcoded text : il veut que le texte qui assure le bouton soit extrzit : ExtractStringResource
